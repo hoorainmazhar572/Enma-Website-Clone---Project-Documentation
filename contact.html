@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up - Modern Template</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="signup-container">
+    <!-- Left Side (Text Section) -->
+    <div class="hero-section signup-left">
+      <h1>Sign up now</h1>
+      <p>Join our creative community and start building your next big idea today.</p>
+
+      <div class="cta-buttons">
+        <a href="#" class="btn btn-buy">Buy now</a>
+        <a href="#" class="btn btn-more">More templates</a>
+      </div>
+
+      <p>Or reach out to us here.</p>
+    </div>
+
+    <!-- Right Side (Form Section) -->
+    <div class="form-section signup-right">
+      <h2>Sign up for free</h2>
+
+      <form id="signupForm">
+        <div class="input-group">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+
+        <div class="input-group">
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" placeholder="example@mail.com" required />
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="privacy" name="privacy" required />
+          <label for="privacy">I agree to the privacy policy</label>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit</button>
+
+        <p class="signin-link">
+          Already have an account? <a href="#">Sign in.</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("signupForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      alert("✅ Successfully Submitted!");
+      this.reset();
+    });
+  </script>
+</body>
+</html>

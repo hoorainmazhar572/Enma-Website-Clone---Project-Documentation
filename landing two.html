@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enma - Modern SaaS Template</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-bg-dark text-white font-sans antialiased">
+
+    <!-- 1. Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-bg-dark border-b border-gray-900/50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center py-4">
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-bold text-white">enma</span>
+                <span class="text-xs text-gray-500 hidden sm:inline-block">— A modern SaaS template</span>
+            </div>
+
+            <!-- Nav Links (Hidden on small screens) -->
+            <div class="hidden lg:flex items-center space-x-6">
+                <a href="landing one.html" class="text-gray-300 hover:text-white transition duration-150">Landing</a>
+                <a href="documentation.html.html" class="text-gray-300 hover:text-white transition duration-150">Documentation</a>
+                </div>
+            </div>
+
+            <!-- Contact Button & Profile Avatar -->
+            <div class="flex items-center space-x-4">
+  <button onclick="window.location.href='contact.html'" 
+          class="px-5 py-2.5 text-sm font-semibold text-bg-dark bg-neon-green rounded-lg shadow-neon hover:bg-white transition duration-300">
+    Contact
+  </button>
+</div>
+
+                <div class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center overflow-hidden border-2 border-neon-green">
+                    <!-- Placeholder Avatar -->
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section class="relative pt-16 pb-32 overflow-hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="relative z-10 grid md:grid-cols-2 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="md:col-span-1">
+                    <h1 class="text-5xl sm:text-7xl lg:text-8xl font-extrabold leading-tight tracking-tighter mb-6">
+                        Stay Connected <span class="block">With Our Cloud</span> Software
+                    </h1>
+                    <p class="text-xl text-gray-400 mb-10 max-w-lg">
+                        Jumpstart your very own gorgeous site with our modern template.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <button class="px-8 py-3.5 text-base font-semibold text-bg-dark bg-white rounded-lg hover:bg-gray-200 transition duration-300 shadow-lg">
+                            Know more
+                        </button>
+                        <button class="px-8 py-3.5 text-base font-semibold text-white border-2 border-neon-green rounded-lg hover:bg-neon-green hover:text-bg-dark transition duration-300">
+                            More templates
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Graphic/Illustration (SVG is absolute positioned) -->
+                <div class="md:col-span-1 hidden md:block">
+                    <!-- SVG for abstract illustration - simplified for structure -->
+                    <svg id="hero-graphic" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Neon Green Shape -->
+                        <path d="M592 500L250 500C111.9 500 0 388.1 0 250V0L592 500Z" fill="#A8FF1A"/>
+                        <!-- White Abstract Hand/Shape -->
+                        <path d="M450 150C450 150 550 100 550 50C550 0 500 0 450 50C400 100 450 150 450 150Z" fill="white" transform="rotate(30, 450, 150)"/>
+                        <path d="M300 200C300 200 400 150 400 100C400 50 350 50 300 100C250 150 300 200 300 200Z" fill="white" transform="rotate(-15, 300, 200)"/>
+                        <path d="M380 280C380 280 480 230 480 180C480 130 430 130 380 180C330 230 380 280 380 280Z" fill="white" transform="rotate(45, 380, 280)"/>
+                        <!-- Black Noise/Texture -->
+                        <rect x="0" y="0" width="600" height="500" fill="url(#noise-texture)" style="mix-blend-mode: multiply; opacity: 0.1;"/>
+                        <defs>
+                            <pattern id="noise-texture" width="10" height="10" patternUnits="userSpaceOnUse">
+                                <rect width="1" height="1" fill="black" x="0" y="0"/>
+                                <rect width="1" height="1" fill="black" x="4" y="2"/>
+                                <rect width="1" height="1" fill="black" x="7" y="5"/>
+                            </pattern>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Logo/Trust Section -->
+        <section class="py-24 bg-bg-light-dark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-extrabold mb-4">
+                    Used by industry leaders you know
+                </h2>
+                <p class="text-gray-400 mb-16 max-w-xl mx-auto">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                </p>
+
+                <!-- Logos/Icons Grid -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-12 items-center justify-items-center">
+                    <div class="text-2xl font-bold text-gray-500 hover:text-neon-green transition duration-300 flex items-center space-x-2">
+                        <!-- Umbrella Icon -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v.01M17.657 6.343A8 8 0 1111.999 4L12 4z"></path></svg>
+                        <span>Luminous</span>
+                    </div>
+                    <div class="text-2xl font-bold text-gray-500 hover:text-neon-green transition duration-300 flex items-center space-x-2">
+                         <!-- Cloud Icon -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.976 4 4 0 00-7.974 0A4 4 0 003 15z"></path></svg>
+                        <span>Umbrella</span>
+                    </div>
+                    <div class="text-2xl font-bold text-gray-500 hover:text-neon-green transition duration-300 flex items-center space-x-2">
+                        <!-- Leaf Icon -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <span>Greenish</span>
+                    </div>
+                    <div class="text-2xl font-bold text-gray-500 hover:text-neon-green transition duration-300 flex items-center space-x-2">
+                        <!-- Network Icon -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span>Network</span>
+                    </div>
+                    <div class="text-2xl font-bold text-gray-500 hover:text-neon-green transition duration-300 flex items-center space-x-2 col-span-2 sm:col-span-1">
+                        <!-- Home Icon -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        <span>Sitema</span>
+                    </div>
+                </div>
+
+                <button class="mt-20 px-10 py-3 text-base font-semibold text-bg-dark bg-white rounded-lg hover:bg-gray-200 transition duration-300 shadow-lg">
+                    Purchase template
+                </button>
+            </div>
+        </section>
+
+        <!-- 4. Feature Section 1 (Split) -->
+        <section class="split-section grid md:grid-cols-2">
+            <!-- Left Side: Dark Background -->
+            <div class="p-10 sm:p-20 lg:p-32 bg-bg-dark flex flex-col justify-center">
+                <h2 class="text-5xl font-extrabold mb-4">
+                    Fully responsive
+                </h2>
+                <p class="text-gray-400 mb-8 max-w-md">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                </p>
+                <a href="#" class="text-neon-green font-semibold flex items-center hover:text-white transition duration-200 mb-12">
+                    Purchase template
+                    <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+
+                <!-- Example Card 1 -->
+                <div class="bg-bg-dark p-6 rounded-xl shadow-2xl card-bg-effect max-w-xs transform hover:scale-[1.02] transition duration-300">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 rounded-full bg-gray-700">
+                                <!-- Mabel Pines Avatar -->
+                                <img src="https://placehold.co/40x40/555/FFF?text=MP" alt="Mabel Pines" class="rounded-full">
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold">Mabel Pines</p>
+                                <p class="text-xs text-gray-500">enma</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 text-neon-green" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 14h-2v-4h2v4zm0 5h-2v-2h2v2zm0-17h-2V2h2v3zM5.636 17.364l-1.414 1.414L3 18l1.414-1.414 1.222.885zM18.364 5.636l1.414-1.414L21 6l-1.414 1.414-1.222-.885zM5.636 5.636l-1.414-1.414L3 6l1.414 1.414 1.222-.885zM18.364 17.364l1.414 1.414L21 18l-1.414-1.414-1.222.885zM22 12h-3v-2h3v2zM2 12h3v-2H2v2zM12 22v-3h-2v3h2z"></path></svg>
+                    </div>
+                    <p class="text-4xl font-extrabold mb-2">$100.00</p>
+                    <div class="flex justify-between text-sm text-gray-400">
+                        <span>Transfer fee</span>
+                        <span>$0</span>
+                    </div>
+                    <!-- Mock Graph Placeholder -->
+                    <div class="h-16 mt-4 w-full bg-gray-800 rounded-lg">
+                        <svg viewBox="0 0 100 16" preserveAspectRatio="none" class="w-full h-full">
+                            <polyline fill="none" stroke="#A8FF1A" stroke-width="1" points="0,15 10,10 20,5 30,12 40,8 50,14 60,6 70,10 80,4 90,12 100,8" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Neon Green Background -->
+            <div class="p-10 sm:p-20 lg:p-32 bg-neon-green text-bg-dark flex flex-col justify-center">
+                <h2 class="text-5xl font-extrabold mb-4">
+                    Awesome design
+                </h2>
+                <p class="text-gray-900 mb-8 max-w-md">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                </p>
+                <a href="#" class="text-bg-dark font-semibold flex items-center hover:text-gray-800 transition duration-200 mb-12">
+                    Purchase template
+                    <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+
+                <!-- Example Card 2 (Inverted Colors) -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl max-w-xs transform hover:scale-[1.02] transition duration-300">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 rounded-full bg-gray-200">
+                                <!-- Mabel Pines Avatar -->
+                                <img src="https://placehold.co/40x40/AAA/000?text=MP" alt="Mabel Pines" class="rounded-full">
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-bg-dark">Mabel Pines</p>
+                                <p class="text-xs text-gray-600">enma</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 text-bg-dark" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 14h-2v-4h2v4zm0 5h-2v-2h2v2zm0-17h-2V2h2v3zM5.636 17.364l-1.414 1.414L3 18l1.414-1.414 1.222.885zM18.364 5.636l1.414-1.414L21 6l-1.414 1.414-1.222-.885zM5.636 5.636l-1.414-1.414L3 6l1.414 1.414 1.222-.885zM18.364 17.364l1.414 1.414L21 18l-1.414-1.414-1.222.885zM22 12h-3v-2h3v2zM2 12h3v-2H2v2zM12 22v-3h-2v3h2z"></path></svg>
+                    </div>
+                    <p class="text-4xl font-extrabold text-bg-dark mb-2">Sending credits</p>
+                    <div class="flex justify-between text-sm text-gray-600">
+                        <span>Send credits now</span>
+                        <a href="#" class="text-bg-dark font-semibold">→</a>
+                    </div>
+                    <!-- Mock Graph Placeholder -->
+                    <div class="h-16 mt-4 w-full bg-gray-300 rounded-lg">
+                        <svg viewBox="0 0 100 16" preserveAspectRatio="none" class="w-full h-full">
+                            <polyline fill="none" stroke="#000000" stroke-width="1" points="0,15 10,10 20,5 30,12 40,8 50,14 60,6 70,10 80,4 90,12 100,8" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Feature Section 2 (Grid) -->
+        <section class="py-24 bg-bg-light-dark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl sm:text-5xl font-extrabold text-center mb-16">
+                    Packed with features
+                </h2>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <div class="p-8 bg-bg-dark rounded-xl border border-gray-800 hover:border-neon-green transition duration-300">
+                        <div class="text-3xl text-neon-green mb-4">
+                            <!-- Icon: Responsive -->
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1.5-1.5M15 17l.75 3L17.25 17M11 5H6a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2v-5M9 5a2 2 0 012-2h2a2 2 0 012 2M15 9h2l-2 2h-2V9z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Fully responsive</h3>
+                        <p class="text-gray-400">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        </p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="p-8 bg-bg-dark rounded-xl border border-gray-800 hover:border-neon-green transition duration-300">
+                        <div class="text-3xl text-neon-green mb-4">
+                            <!-- Icon: Design -->
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 10-4 0v1a2 2 0 004 0V4zM19 18a2 2 0 00-4 0v1a2 2 0 004 0v-1zM11 18a2 2 0 00-4 0v1a2 2 0 004 0v-1zM19 4a2 2 0 10-4 0v1a2 2 0 004 0V4z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Awesome design</h3>
+                        <p class="text-gray-400">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        </p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="p-8 bg-bg-dark rounded-xl border border-gray-800 hover:border-neon-green transition duration-300">
+                        <div class="text-3xl text-neon-green mb-4">
+                            <!-- Icon: Layout -->
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Multi layout template</h3>
+                        <p class="text-gray-400">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. CTA/Footer Section -->
+        <section class="py-24 bg-bg-dark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+                
+                <!-- Graphic Illustration -->
+                <div class="relative w-full h-80 md:h-full">
+                    <!-- SVG for abstract character - simplified for structure -->
+                    <svg viewBox="0 0 500 450" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full absolute">
+                        <!-- Neon Green Pants/Shape -->
+                        <path d="M200 450L300 450C355 450 400 405 400 350L400 150L200 150L200 450Z" fill="#A8FF1A" class="shadow-neon-green"/>
+                        <!-- White Body/Hands -->
+                        <path d="M250 50C250 50 300 0 350 50C400 100 350 150 300 100L250 150L200 100C150 150 100 100 150 50C200 0 250 50 250 50Z" fill="white"/>
+                        <path d="M400 200C400 200 450 150 450 100L450 50L400 50L400 100L350 150L400 200Z" fill="white"/>
+                        <!-- Thumbs Up -->
+                        <path d="M420 180C420 180 440 200 460 180C480 160 460 140 440 160L420 180Z" fill="white" transform="rotate(30, 420, 180)"/>
+                    </svg>
+                </div>
+
+                <!-- Subscription Form -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center space-x-4 text-sm font-semibold text-neon-green mb-4">
+                        <span class="flex items-center">
+                            <svg class="w-4 h-4 mr-1.5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 6L9 17l-5-5"></path></svg>
+                            Weekly updates
+                        </span>
+                        <span class="flex items-center">
+                            <svg class="w-4 h-4 mr-1.5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 6L9 17l-5-5"></path></svg>
+                            Stay up to date
+                        </span>
+                    </div>
+
+                    <h2 class="text-5xl sm:text-6xl font-extrabold leading-tight tracking-tighter mb-8">
+                        Subscribe to our mailing list
+                    </h2>
+
+                    <form class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 max-w-lg">
+                        <input type="email" placeholder="Your email" class="flex-grow px-6 py-4 bg-bg-dark border border-gray-700 rounded-xl focus:border-neon-green focus:ring-1 focus:ring-neon-green outline-none placeholder-gray-500 transition duration-200" required>
+                        <button type="submit" class="px-6 py-4 text-base font-semibold text-bg-dark bg-white rounded-xl hover:bg-neon-green transition duration-300 shadow-lg sm:w-auto">
+                            Subscribe
+                        </button>
+                    </form>
+                    
+                    <p class="text-sm text-gray-500 mt-4 flex items-center">
+                        <span class="mr-2 text-xl">✌️</span> We promise not to spam!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simple Footer/Copyright Section -->
+        <footer class="py-8 bg-bg-light-dark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500 text-sm">
+                &copy; 2025 Enma SaaS Template. All rights reserved.
+            </div>
+        </footer>
+
+    </main>
+</body>
+</html>
